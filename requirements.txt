@@ -1,0 +1,51 @@
+# ===== Core =====
+pandas>=2.2
+numpy>=1.26
+scipy>=1.12
+pyarrow>=15
+
+# ===== I/O =====
+openpyxl>=3.1
+python-dotenv>=1.0
+pyyaml>=6.0
+
+# ===== NLP =====
+spacy>=3.7
+# After installing spaCy: python -m spacy download pt_core_news_sm
+sentence-transformers>=3.0
+transformers>=4.40
+torch>=2.2
+
+# ===== ML / Eval =====
+scikit-learn>=1.4
+networkx>=3.2
+umap-learn>=0.5
+bert-score>=0.3.13
+sacrebleu>=2.4
+rouge-score>=0.1.2
+
+# ===== Weak supervision =====
+snorkel>=0.10
+
+# ===== LLM clients =====
+anthropic>=0.40
+openai>=1.30
+tiktoken>=0.7
+
+# ===== Scraping (LEANX) =====
+httpx>=0.27
+tenacity>=8.2
+beautifulsoup4>=4.12
+lxml>=5.1
+
+# ===== Visualization =====
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+
+# ===== Dev / Notebooks =====
+jupyter>=1.0
+ipykernel>=6.29
+ruff>=0.4
+mypy>=1.10
+pytest>=8.0

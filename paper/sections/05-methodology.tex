@@ -1,0 +1,40 @@
+\section{Methodology}
+\label{sec:method}
+
+\subsection{Pipeline Overview}
+% TODO: architecture figure (TikZ or matplotlib)
+% Bronze (SAP raw) → Preproc → Embedding → Clustering → RAG → LLM Naming → Silver
+
+\subsection{Stage 1: SAP-Aware Preprocessing}
+% TODO: describe the radical PT-BR pipeline
+% - Normalization (case, ordinals, punctuation)
+% - Expansion of SAP-BR abbreviations (Vlr→valor, Qtd→quantidade, etc.)
+% - Removal of SAP codes (regex prefixes 0/Z/Y/4Z/X)
+% - Detection and removal of noise flags
+% - Lemmatization with spaCy pt_core_news_sm, preserving accents
+
+\subsection{Stage 2: Multilingual Sentence Embeddings}
+% TODO: justify model choice after benchmark
+% Candidates: MiniLM, multilingual-e5, LaBSE, mpnet
+
+\subsection{Stage 3: Frequency-Aware Clustering}
+% TODO: clustering by COLUMN_NAME + cosine similarity
+% Calibrated similarity threshold
+% Frequency as canonicality signal
+
+\subsection{Stage 4: RAG over \harmoniabench}
+% TODO: retrieval of additional LEANX context to enrich the LLM prompt
+
+\subsection{Stage 5: LLM Business Name Generation}
+% TODO: structured prompt, few-shot examples, output constraints
+
+\subsection{Algorithm}
+\begin{algorithm}
+\caption{Hybrid SAP Metadata Harmonization}
+\label{alg:pipeline}
+\begin{algorithmic}[1]
+\STATE \textbf{Input:} columns $C$ with descriptions $D$, LEANX context $L$
+\STATE \textbf{Output:} clusters $\mathcal{K}$ and business names $B$
+% TODO
+\end{algorithmic}
+\end{algorithm}

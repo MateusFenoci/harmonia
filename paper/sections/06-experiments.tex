@@ -1,0 +1,40 @@
+\section{Experiments}
+\label{sec:experiments}
+
+\subsection{Experimental Setup}
+% TODO: hardware, software, seeds, configs in experiments/configs/
+
+\subsection{Baselines}
+% TODO:
+% - Lexical: Jaccard, Levenshtein, TF-IDF + cosine
+% - Embedding: MiniLM, mpnet, multilingual-e5, LaBSE
+% - Schema matching: COMA-style
+% - LLM zero-shot: Claude Opus, GPT-4o
+
+\subsection{Research Questions}
+\begin{itemize}
+    \item \textbf{RQ1:} How does the proposed pipeline compare to baselines on schema matching (Task 1)?
+    \item \textbf{RQ2:} How does it compare on business name generation (Task 2)?
+    \item \textbf{RQ3:} What is the contribution of each pipeline stage (ablation)?
+    \item \textbf{RQ4:} How sensitive is performance to embedding choice, threshold, and LLM?
+    \item \textbf{RQ5:} What are the cost--quality trade-offs at production scale?
+    \item \textbf{RQ6:} Does the approach generalize to a non-SAP schema?
+\end{itemize}
+
+\subsection{Schema Matching Results (RQ1)}
+% TODO: table P/R/F1/MRR
+
+\subsection{Business Naming Results (RQ2)}
+% TODO: table BERTScore/BLEU/ROUGE + human Likert
+
+\subsection{Ablation Study (RQ3)}
+% TODO: ablation table
+
+\subsection{Sensitivity Analysis (RQ4)}
+% TODO: charts
+
+\subsection{Cost Analysis (RQ5)}
+% TODO: latency, tokens, USD per 1k columns
+
+\subsection{Generalization to a Non-SAP Schema (RQ6)}
+% TODO: replication on public Oracle EBS / Salesforce metadata

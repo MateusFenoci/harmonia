@@ -1,0 +1,6 @@
+# latexmk config: build PDF via pdflatex + BibTeX, output in build/
+$pdf_mode = 1;
+$pdflatex = 'pdflatex -interaction=nonstopmode -synctex=1 -file-line-error %O %S';
+$bibtex_use = 2;
+$out_dir = 'build';
+$clean_ext = "synctex.gz acn acr alg aux bbl bcf blg brf fdb_latexmk fls glg glo gls glsdefs idx ilg ind ist lof log lot nav nlo nls out run.xml snm toc vrb xdy";

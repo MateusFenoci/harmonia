@@ -1,0 +1,111 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+% ===== Encoding & language =====
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+
+% ===== Math and symbols =====
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{mathtools}
+
+% ===== Algorithms =====
+\usepackage{algorithmic}
+\usepackage{algorithm}
+
+% ===== Graphics and tables =====
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{subcaption}
+\usepackage{tikz}
+\usetikzlibrary{shapes,arrows.meta,positioning,fit,calc}
+
+% ===== Hyperlinks and citations =====
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cleveref}
+\usepackage{url}
+
+% ===== Lists and code =====
+\usepackage{enumitem}
+\usepackage{listings}
+\lstset{
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  columns=fullflexible,
+  showstringspaces=false,
+}
+
+% ===== Professional tables =====
+\renewcommand{\arraystretch}{1.15}
+
+% ===== Custom commands =====
+\usepackage{xspace}
+\newcommand{\harmonia}{\textsc{Harmonia}\xspace}
+\newcommand{\harmoniabench}{\textsc{Harmonia-Bench}\xspace}
+
+% =========================================================
+\begin{document}
+
+\title{\harmonia: Semantic Harmonization of SAP Metadata \\
+for Industrial Lakehouses}
+
+\author{
+\IEEEauthorblockN{Mateus Fenoci}
+\IEEEauthorblockA{\textit{[Institution]} \\
+[City, Country] \\
+fenocimateus@gmail.com}
+\and
+\IEEEauthorblockN{[Advisor Name]}
+\IEEEauthorblockA{\textit{Departamento de Ciência da Computação} \\
+\textit{Universidade Federal de Minas Gerais}\\
+Belo Horizonte, Brazil \\
+[advisor@dcc.ufmg.br]}
+}
+
+\maketitle
+
+\begin{abstract}
+% TODO: 200 words. Structure: context (2 sentences) → problem (2 sentences) → contribution (3 sentences) → results (2 sentences) → impact (1 sentence).
+SAP ERPs are the backbone of data operations in over 77\% of Fortune 500 industrial
+companies, yet their column-level metadata is fragmented across heterogeneous sources
+(ECC, BW, HANA), encoded in German technical acronyms, and routinely mixed with
+multilingual auto-generated descriptions. This metadata noise propagates through
+Medallion-style lakehouses, degrading data discovery and business catalog quality.
+We introduce \harmoniabench, the first public benchmark for semantic harmonization
+of SAP metadata, covering the FI, MM, and PP modules with curated equivalence pairs
+and business-name annotations. We further propose \harmonia, a hybrid pipeline
+combining language-specific preprocessing, multilingual sentence embeddings,
+frequency-aware clustering, and retrieval-augmented LLM naming. Across schema-matching
+and naming tasks, our approach outperforms lexical, embedding-only, and zero-shot LLM
+baselines in both automatic and human evaluations. We discuss deployment in a
+production Databricks lakehouse, including cost and latency trade-offs.
+\end{abstract}
+
+\begin{IEEEkeywords}
+schema matching, metadata harmonization, large language models,
+sentence embeddings, ERP systems, SAP, data lakehouse, medallion architecture
+\end{IEEEkeywords}
+
+% =========================================================
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-problem-formulation}
+\input{sections/04-harmonia-bench}
+\input{sections/05-methodology}
+\input{sections/06-experiments}
+\input{sections/07-discussion}
+\input{sections/08-conclusion}
+
+% =========================================================
+\section*{Acknowledgments}
+% TODO: acknowledgments (advisor, UFMG, potential funding)
+
+% =========================================================
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

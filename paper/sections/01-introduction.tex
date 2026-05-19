@@ -1,0 +1,44 @@
+\section{Introduction}
+\label{sec:introduction}
+
+% Paragraph 1: industrial context (SAP is ubiquitous in industry)
+% TODO
+
+% Paragraph 2: Medallion / Lakehouse architectures as destination of SAP data
+% TODO
+
+% Paragraph 3: the concrete problem — fragmented metadata, technical German, BW vs ECC noise
+% TODO: include 1-2 real examples (e.g., MATNR appearing under 5 different descriptions)
+
+% Paragraph 4: why existing approaches fail
+%   - classical schema matching does not handle multilingualism
+%   - pure embeddings confuse SAP acronyms with English
+%   - zero-shot LLMs hallucinate over domain vocabulary
+% TODO
+
+% Paragraph 5: enumerated contributions
+\noindent\textbf{Contributions.} This paper makes the following contributions:
+\begin{itemize}
+    \item \textbf{C1. \harmoniabench:} the first public benchmark for SAP metadata
+    harmonization, covering FI, MM, and PP modules with curated equivalence pairs
+    and human-validated business names.
+    \item \textbf{C2. Hybrid pipeline (\harmonia):} a method combining Portuguese-specific
+    SAP preprocessing, multilingual embeddings, frequency-aware clustering,
+    and retrieval-augmented LLM business naming.
+    \item \textbf{C3. Empirical study:} systematic comparison against five
+    baseline families using both automatic and human metrics, including a
+    deployment cost analysis.
+    \item \textbf{C4. Generalization analysis:} replication on a non-SAP schema
+    to demonstrate transferability beyond the SAP ecosystem.
+\end{itemize}
+
+% Paragraph 6: paper organization
+The remainder of this paper is organized as follows.
+\Cref{sec:related-work} reviews prior work on schema matching, metadata
+enrichment, and LLM-based table understanding.
+\Cref{sec:problem} formalizes the harmonization task.
+\Cref{sec:benchmark} introduces \harmoniabench.
+\Cref{sec:method} details the proposed pipeline.
+\Cref{sec:experiments} reports experimental results.
+\Cref{sec:discussion} discusses threats to validity and deployment.
+\Cref{sec:conclusion} concludes.
